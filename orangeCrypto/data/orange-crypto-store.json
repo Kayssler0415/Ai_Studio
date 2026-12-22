@@ -1,0 +1,33 @@
+{
+  "alerts": [],
+  "settings": {
+    "quietHours": {
+      "enabled": true,
+      "startTime": "23:00",
+      "endTime": "07:00",
+      "timezoneOffsetMin": -540
+    },
+    "soundEnabled": false,
+    "pushEnabled": true,
+    "vibrateEnabled": true,
+    "backgroundMonitorEnabled": true,
+    "lowBatteryStopEnabled": true,
+    "lowBatteryThreshold": 15,
+    "defaultExchange": "upbit",
+    "watchlist": [
+      "BTC",
+      "ETH",
+      "XRP",
+      "SOL",
+      "DOGE",
+      "ADA",
+      "AVAX",
+      "LINK",
+      "DOT",
+      "TRX",
+      "SUI",
+      "SHIB"
+    ]
+  },
+  "logs": []
+}

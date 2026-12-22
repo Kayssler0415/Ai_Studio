@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>오렌지 트립토 (Orange Crypto) · 실시간 암호화폐 가격 알림</title>
+    <meta name="description" content="실시간 거래소 시세 기반 암호화폐 최저·최고가 도달 푸시 알림, 수면 방해 금지 시간, 1분 간격 최대 5회 반복 알림 및 일일 리포트" />
+    <meta property="og:title" content="오렌지 트립토 (Orange Crypto)" />
+    <meta property="og:description" content="실시간 거래소 시세 기반 암호화폐 최저·최고가 도달 푸시 알림 및 차트 분석" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#F97316" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/BrandIcon_1937414e.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/BrandIcon_1937414e.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('orange_crypto_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-slate-900 dark:bg-[#0B0D12] dark:text-slate-100 antialiased selection:bg-orange-500/20 selection:text-orange-600 dark:selection:text-orange-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
