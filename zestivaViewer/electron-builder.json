@@ -1,0 +1,107 @@
+{
+  "appId": "com.zestive.viewer",
+  "productName": "Zestive Viewer",
+  "icon": "public/assets/aistudio/iconViewer_6848c1c7.png",
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "directories": {
+    "output": "dist-electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "public/**/*",
+    "index.js",
+    "package.json"
+  ],
+  "fileAssociations": [
+    {
+      "ext": [
+        "jpg", "jpeg", "png", "webp", "gif", "bmp", "svg", "ico", "heic", "heif", "avif",
+        "psd", "raw", "crw", "cr2", "cr3", "nef", "arw", "dng", "raf", "orf", "rw2", "pef", "srw"
+      ],
+      "name": "Image File",
+      "description": "Zestive Viewer Image Document",
+      "role": "Viewer"
+    }
+  ],
+  "win": {
+    "icon": "public/assets/aistudio/iconViewer_6848c1c7.png",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "fileAssociations": [
+      {
+        "ext": [
+          "jpg", "jpeg", "png", "webp", "gif", "bmp", "svg", "ico", "heic", "heif", "avif",
+          "psd", "raw", "crw", "cr2", "cr3", "nef", "arw", "dng", "raf", "orf", "rw2", "pef", "srw"
+        ],
+        "name": "Image File",
+        "description": "Zestive Viewer Image Document",
+        "role": "Viewer"
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": "always",
+    "createStartMenuShortcut": true,
+    "shortcutName": "Zestive Viewer",
+    "artifactName": "Zestive_Viewer_${version}_Setup.exe"
+  },
+  "portable": {
+    "artifactName": "Zestive_Viewer_${version}_Portable.exe"
+  },
+  "mac": {
+    "icon": "public/assets/aistudio/iconViewer_6848c1c7.png",
+    "category": "public.app-category.photography",
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["arm64"]
+      },
+      {
+        "target": "zip",
+        "arch": ["arm64"]
+      }
+    ],
+    "fileAssociations": [
+      {
+        "ext": [
+          "jpg", "jpeg", "png", "webp", "gif", "bmp", "svg", "ico", "heic", "heif", "avif",
+          "psd", "raw", "crw", "cr2", "cr3", "nef", "arw", "dng", "raf", "orf", "rw2", "pef", "srw"
+        ],
+        "name": "Image File",
+        "role": "Viewer",
+        "rank": "Default"
+      }
+    ],
+    "artifactName": "Zestive_Viewer_${version}_mac_${arch}.${ext}"
+  },
+  "dmg": {
+    "title": "Zestive Viewer ${version}",
+    "icon": "public/assets/aistudio/iconViewer_6848c1c7.png",
+    "contents": [
+      {
+        "x": 130,
+        "y": 220
+      },
+      {
+        "x": 410,
+        "y": 220,
+        "type": "link",
+        "path": "/Applications"
+      }
+    ]
+  }
+}

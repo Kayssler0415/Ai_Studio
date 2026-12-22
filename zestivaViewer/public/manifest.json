@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Zestive Viewer - 초고속 맥 & 윈도우 이미지 뷰어",
+  "short_name": "Zestive Viewer",
+  "description": "알씨 및 ACDSee 스타일의 초고속 맥 & 윈도우 이미지 뷰어 스튜디오",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#121212",
+  "background_color": "#121212",
+  "icons": [
+    {
+      "src": "./assets/aistudio/iconViewer_6848c1c7.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/aistudio/zestiveLogo_8b39dd78.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
