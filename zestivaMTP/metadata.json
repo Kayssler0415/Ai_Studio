@@ -1,0 +1,6 @@
+{
+  "name": "Zestiva MTP",
+  "description": "Mac과 Android 휴대폰 간의 간편한 드래그 앤 드롭 USB 파일 복사 프로그램입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
