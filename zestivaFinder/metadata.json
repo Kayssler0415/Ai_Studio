@@ -1,0 +1,6 @@
+{
+  "name": "Zestiva Finder",
+  "description": "Mac과 Windows 외장 하드 간 파일 시스템을 초월해 양방향 파일 전송과 실시간 데이터 동기화를 지원하는 크로스 플랫폼 데이터 매니저",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
